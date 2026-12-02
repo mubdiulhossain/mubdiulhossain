@@ -1,55 +1,51 @@
-# Portfolio update WIP
-# Hi, I'm Mubdiul Hossain  
+# Hi, I'm Mubdiul Hossain
 
- ** AI & Computer Vision Researcher | Software Developer | Android + Web Enthusiast**
+**AI & Computer Vision Engineer | Machine Learning Pipelines | On-Device Inference**
 
-I’m passionate about transforming research and ideas into intelligent, real-world software.  
-With hands-on experience in **AI-powered Android apps**, **backend development**, and **computer vision**,  
-I focus on bridging innovation with usability.
+I build end-to-end computer vision and machine learning systems, from dataset curation and model training to quantized deployment on mobile and edge hardware.
 
 ---
 
-### About Me
-- Experienced in **AI, Deep Learning, and Computer Vision**, specializing in medical imaging (retinal analysis).  
-- 3 years of combined **research and software development** experience in **Android (Kotlin)**, **Python**, and **Laravel**.  
-- Winner of **4 international innovation awards** and author of **3 Scopus-indexed publications**.  
-- M.Sc. (Research) in Information Technology, **Multimedia University**, Malaysia.
-- B.Comp.Sci. in Software Engineering, **Multimedia University**, Malaysia.
-- Creator of **mRIA**, an AI-driven mobile app for Diabetic Retinopathy screening.
+### Core Focus
+- **Computer Vision & Applied ML:** Real-time gesture recognition, UI element detection, and medical image segmentation/classification.
+- **Data & Training Pipelines:** Vectorized preprocessing (NumPy/OpenCV), landmark extraction (MediaPipe), class-imbalance handling, and reproducible validation.
+- **On-Device Deployment:** Model conversion, quantization, and latency optimization using TensorFlow Lite and ONNX Runtime on Android.
+- **Background:** M.Sc. (Research) in IT and B.Comp.Sci. in Software Engineering (Multimedia University, Malaysia), with 3 Scopus-indexed publications and 4 international innovation awards.
 
 ---
 
 ### Tech Stack
-**Languages:** Kotlin, Python, Java, PHP, JavaScript, C++, C  
-**AI & CV:** TensorFlow, Keras, TFLite, CNN, OpenCV, Scikit-learn  
-**Web & Backend:** Laravel, Django, REST APIs, MySQL, PostgreSQL, LEMP  
-**Mobile:** Android (Kotlin/Java), Firebase  
-**Tools:** Android Studio, Git, IntelliJ, Postman, XAMPP, SourceTree  
+- **Languages:** Python, Kotlin, Java, C++, SQL
+- **ML & Computer Vision:** PyTorch, TensorFlow, Keras, OpenCV, MediaPipe, Scikit-learn, NumPy, Pandas
+- **Deployment & Inference:** TensorFlow Lite (TFLite), ONNX Runtime, Android (Chaquopy)
+- **Backend & Tools:** Linux, Docker, Git, REST APIs, PostgreSQL, MySQL
 
 ---
 
-### Featured Projects
-- **[mRIA – Mobile Retinal Image Analysis](https://github.com/mubdiulhossain/MyRIA_Mobile)**  
-  Award-winning AI Android app for diabetic retinopathy detection using Python (Computer Vision) and TFLite (Deep Learning).
+### Selected Engineering Work
 
-- **[Player & Inventory Analytics API (Private for now)](https://github.com/mubdiulhossain/analytics-api)**  
-  API built with Laravel + LEMP stack to analyze user metrics from 2000+ records.  
+- **Real-Time 14-Class Hand Gesture Recognition Pipeline** *(Production / Proprietary)*  
+  Built an end-to-end landmark and sequence classification pipeline (9 dynamic motion classes and 5 static poses) trained on 16,000+ curated MediaPipe hand samples, achieving **96.47% validation accuracy** and **95% macro F1** for real-time edge inference.
 
-- **[Airline Management System](https://github.com/mubdiulhossain/AirlineManager)**  
-  Android app implementing MVVM architecture with Firebase integration.
+- **Real-Time UI Element Detection Pipeline** *(Production / Proprietary)*  
+  Designed dataset curation, vectorized OpenCV preprocessing, and detection/quantization workflows optimized for low-latency on-device execution.
 
----
+- **[mRIA - Mobile Retinal Image Analysis](https://github.com/mubdiulhossain/MyRIA_Mobile)**  
+  On-device Diabetic Retinopathy screening application integrating quantized ResNet50-UNet and classification models in TensorFlow Lite with OpenCV preprocessing on Android.
 
-### Highlights
-- **4× International Awards** (including ITEX Gold & MTE Outstanding Innovation)  
-- **3 Scopus-Indexed Publications** on AI-driven retinal image analysis  
-- Invited by Malaysia’s **Ministry of Economics** to present AI work (2024)
+- **[FundusClassifier](https://github.com/mubdiulhossain/FundusClassifier)**  
+  Deep learning pipeline for automated retinal fundus image classification and evaluation.
 
 ---
 
-### Connect with Me
- [LinkedIn](https://www.linkedin.com/in/mubdiul/)  
- [GitHub](https://github.com/mubdiulhossain)  
- [Email](mailto:hossainmubdiul@gmail.com)
+### Recognition & Publications
+- **3 Scopus-Indexed Publications** in AI-driven medical and retinal image analysis.
+- **4 International Innovation Awards**, including ITEX Gold Medal and MTE Outstanding Innovation Award.
+- Invited presenter at the **AI for Everyone** ceremony hosted by Intel and Malaysia's Ministry of Economics (2024).
 
 ---
+
+### Contact
+- **LinkedIn:** [linkedin.com/in/mubdiul](https://www.linkedin.com/in/mubdiul/)
+- **GitHub:** [github.com/mubdiulhossain](https://github.com/mubdiulhossain)
+- **Email:** hossainmubdiul@gmail.com
