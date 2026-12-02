@@ -7,10 +7,10 @@ I build end-to-end computer vision and machine learning systems, from dataset cu
 ---
 
 ### Core Focus
-- **Computer Vision & Applied ML:** Real-time gesture recognition, UI element detection, and medical image segmentation/classification.
-- **Data & Training Pipelines:** Vectorized preprocessing (NumPy/OpenCV), landmark extraction (MediaPipe), class-imbalance handling, and reproducible validation.
-- **On-Device Deployment:** Model conversion, quantization, and latency optimization using TensorFlow Lite and ONNX Runtime on Android.
-- **Background:** M.Sc. (Research) in IT and B.Comp.Sci. in Software Engineering (Multimedia University, Malaysia), with 3 Scopus-indexed publications and 4 international innovation awards.
+- **Applied Machine Learning & Computer Vision:** Designing and training models for classification, detection, and segmentation tasks.
+- **Data & ML Pipelines:** Building end-to-end data ingestion, preprocessing, and validation workflows.
+- **Model Deployment:** Optimizing and quantizing models for low-latency inference on edge and mobile devices.
+- **Background:** M.Sc. (Research) in IT and B.Comp.Sci. in Software Engineering, with 3 Scopus-indexed publications and 4 international innovation awards.
 
 ---
 
