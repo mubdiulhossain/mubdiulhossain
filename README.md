@@ -8,30 +8,36 @@ I build end-to-end computer vision and machine learning systems, from dataset cu
 
 ### Core Focus
 - **Applied Machine Learning & Computer Vision:** Designing and training models for classification, detection, and segmentation tasks.
-- **Data & ML Pipelines:** Building end-to-end data ingestion, preprocessing, and validation workflows.
+- **Sequence & Gesture Modeling:** Designing finger and motion aware temporal models for landmark-based gesture recognition.
+- **Data & ML Pipelines:** Building end-to-end data collection, curation, preprocessing, and validation workflows.
 - **Model Deployment:** Optimizing and quantizing models for low-latency inference on edge and mobile devices.
-- **Background:** M.Sc. (Research) in IT and B.Comp.Sci. in Software Engineering, with 3 Scopus-indexed publications and 4 international innovation awards.
+- **Background:** M.Sc. (Research) in IT and B.Comp.Sci. in Software Engineering, with 3 Scopus-indexed publications and 4 international awards.
 
 ---
 
 ### Tech Stack
-- **Languages:** Python, Kotlin, Java, C++, SQL
-- **ML & Computer Vision:** PyTorch, TensorFlow, Keras, OpenCV, MediaPipe, Scikit-learn, NumPy, Pandas
-- **Deployment & Inference:** TensorFlow Lite (TFLite), ONNX Runtime, Android (Chaquopy)
-- **Backend & Tools:** Linux, Docker, Git, REST APIs, PostgreSQL, MySQL
+- **Languages:** Python, C++, C, Java, Kotlin, Dart, PHP, JavaScript, SQL
+- **Machine Learning & Computer Vision:** PyTorch, TensorFlow, Keras, Ultralytics YOLO, Supervision, OpenCV, MediaPipe, Scikit-learn,torchvision, scikit-image, Pillow, SciPy
+- **Models & Methods:** CNNs, ResNet50-UNet, YOLO, temporal convolutional networks (TCN), FCN, MLP, MobileNetv | Image detection, segmentation, classification
+- **Data & Analysis:** NumPy, Pandas, Jupyter, Google Colab, Conda, Matplotlib, 
+- **Deployment & Inference:** TensorFlow Lite (TFLite), ONNX, ONNX Runtime (CUDA), TensorRT, INT8 quantization, Embedded Linux, Android (Chaquopy), iOS, Flutter
+- **Backend & Tools:** Linux, Windows, macOS, Docker, Git, REST APIs, Laravel, LEMP, PostgreSQL, MySQL, PyQt5, ADB
 
 ---
 
 ### Selected Engineering Work
 
-- **[Real-Time 14-Class Hand Gesture Recognition Pipeline](https://github.com/mubdiulhossain/hand_gesture_classification/)** *(Production / Proprietary)*  
-  Built an end-to-end landmark and sequence classification pipeline (9 dynamic motion classes and 5 static poses) trained on  17,900+ curated MediaPipe landmark samples, achieving **97% validation accuracy** and **95% macro F1** for real-time edge inference.
+- **[Real-Time Hand Gesture Recognition Pipeline](https://github.com/mubdiulhossain/hand_gesture_classification/)** *(Production / Proprietary)*  
+  Built an end-to-end landmark sequence classification pipeline for hands-free media control, covering data collection, curation, training, and mobile export. A finger and motion aware temporal model recognizes 9 dynamic gestures, trained on 17,900+ curated MediaPipe landmark samples (10 FPS) and reaching **95% macro F1** on held-out participants. Case study only; source code is not public.
 
 - **[Media UI Control Detection Pipeline](https://github.com/mubdiulhossain/media_ui_control_detector)** *(Production / Proprietary)*  
-  YOLO training pipeline for detecting streaming media controls on desktop, Android, and Apple devices, covering data collection, curation, training, and export. Case study only; source code is not public.
+  YOLO training pipeline for detecting 14 streaming media control classes on desktop, Android, and Apple devices, trained on 5,000+ automatically collected UI images across 54 streaming platforms and reaching **98.5% mAP50**. Case study only; source code is not public.
 
 - **[mRIA - Mobile Retinal Image Analysis](https://github.com/mubdiulhossain/MyRIA_Mobile)**  
-  On-device Diabetic Retinopathy screening application integrating quantized ResNet50-UNet and classification models in TensorFlow Lite with OpenCV preprocessing on Android.
+  Award-winning on-device Diabetic Retinopathy screening application integrating a modified ResNet50-UNet and classification models in TensorFlow Lite with OpenCV preprocessing on Android. [Research code](https://github.com/mubdiulhossain/RBV_OD_and_DR_Multiclass_Segmentation).
+
+- **[AI Technical Tasks - LLM, NLP & RAG Exercises](https://github.com/mubdiulhossain/ai-technical-tasks)** *(Exploratory)*  
+  A set of six small exercises exploring embeddings and similarity search, intent classification, lead scoring with XGBoost, prompting a small local LLM (Phi-3), and a basic RAG chatbot. Built on synthetic data as a hands-on introduction to LLM tooling.
 
 - **[FundusClassifier](https://github.com/mubdiulhossain/FundusClassifier)**  
   Deep learning pipeline for automated retinal fundus image classification and evaluation.
@@ -40,8 +46,8 @@ I build end-to-end computer vision and machine learning systems, from dataset cu
 
 ### Recognition & Publications
 - **3 Scopus-Indexed Publications** in AI-driven medical and retinal image analysis.
-- **4 International Innovation Awards**, including ITEX Gold Medal and MTE Outstanding Innovation Award.
-- Invited presenter at the **AI for Everyone** ceremony hosted by Intel and Malaysia's Ministry of Economics (2024).
+- **4 International Awards**, including the ITEX Gold Award, MTE Gold and Outstanding Innovation Awards, and the IEEE ICOCO Best Paper Award.
+- Invited to showcase mRIA at the **AI for Everyone** opening ceremony hosted by Intel and Malaysia's Ministry of Economics (2024).
 
 ---
 
