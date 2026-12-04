@@ -25,7 +25,7 @@ I build end-to-end computer vision and machine learning systems, from dataset cu
 ### Selected Engineering Work
 
 - **[Real-Time 14-Class Hand Gesture Recognition Pipeline](https://github.com/mubdiulhossain/hand_gesture_classification/)** *(Production / Proprietary)*  
-  Built an end-to-end landmark and sequence classification pipeline (9 dynamic motion classes and 5 static poses) trained on 16,000+ curated MediaPipe hand samples, achieving **97% validation accuracy** and **95% macro F1** for real-time edge inference.
+  Built an end-to-end landmark and sequence classification pipeline (9 dynamic motion classes and 5 static poses) trained on  17,900+ curated MediaPipe landmark samples, achieving **97% validation accuracy** and **95% macro F1** for real-time edge inference.
 
 - **[Media UI Control Detection Pipeline](https://github.com/mubdiulhossain/media_ui_control_detector)** *(Production / Proprietary)*  
   YOLO training pipeline for detecting streaming media controls on desktop, Android, and Apple devices, covering data collection, curation, training, and export. Case study only; source code is not public.
