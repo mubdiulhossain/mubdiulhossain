@@ -39,6 +39,9 @@ I build end-to-end computer vision and machine learning systems, from data engin
 - **[AI Technical Tasks - LLM, NLP & RAG Exercises](https://github.com/mubdiulhossain/ai-technical-tasks)** *(Exploratory)*  
   A set of six small exercises exploring embeddings and similarity search, intent classification, lead scoring with XGBoost, prompting a small local LLM (Phi-3), and a basic RAG chatbot. Built on synthetic data as a hands-on introduction to LLM tooling.
 
+- **[Player Analytics CRM](https://github.com/mubdiulhossain/player-analytics-crm-demo)** *(Production / Proprietary)*  
+  Laravel backend API that turns raw game events into business metrics such as new and cumulative players, growth, most active hour, time spent, and churn rate, returned as JSON for dashboards. Supports multiple games, with metrics calculated using Eloquent and SQL on MySQL. Case study only; source code is not public.
+
 - **[FundusClassifier](https://github.com/mubdiulhossain/FundusClassifier)**  
   Deep learning pipeline for automated retinal fundus image classification and evaluation.
 
