@@ -33,7 +33,7 @@ I build end-to-end computer vision and machine learning systems, from data engin
 - **[Media UI Control Detection Pipeline](https://github.com/mubdiulhossain/media_ui_control_detector)** *(Production / Proprietary)*  
   YOLO training pipeline for detecting 14 streaming media control classes on desktop, Android, and Apple devices, trained on 5,000+ automatically collected UI images across 54 streaming platforms and reaching **98.5% mAP50**. Case study only; source code is not public.
 
-- **[mRIA - Mobile Retinal Image Analysis](https://github.com/mubdiulhossain/MyRIA_Mobile)**  
+- **[mRIA - Mobile Retinal Image Analysis](https://github.com/mubdiulhossain/MyRIA_Mobile)**  *(Research Demo)*  
   Award-winning on-device Diabetic Retinopathy screening application integrating a modified ResNet50-UNet and classification models in TensorFlow Lite with OpenCV preprocessing on Android. [Research code](https://github.com/mubdiulhossain/RBV_OD_and_DR_Multiclass_Segmentation).
 
 - **[AI Technical Tasks - LLM, NLP & RAG Exercises](https://github.com/mubdiulhossain/ai-technical-tasks)** *(Exploratory)*  
