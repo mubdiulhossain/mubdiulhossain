@@ -2,7 +2,7 @@
 
 **Machine Learning & Computer Vision Engineer | Software Engineering Pipelines**
 
-I build end-to-end computer vision and machine learning systems, from dataset curation and model training to quantized deployment on mobile and edge hardware. I also engineer the supporting software ecosystem such as developing web, desktop, and embedded applications for data automation, analysis, and real-world system integration.
+I build end-to-end computer vision and machine learning systems, from data engineering,feature engineering and model development to optimized deployment on mobile and edge hardware. I also engineer the supporting software ecosystem such as developing web, desktop, and embedded applications for data automation, analysis, and real-world system integration.
 
 ---
 
