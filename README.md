@@ -25,7 +25,7 @@ I build end-to-end computer vision and machine learning systems, from data engin
 
 ---
 
-### Selected Engineering Work
+### Featured Projects
 
 - **[Real-Time Hand Gesture Recognition Pipeline](https://github.com/mubdiulhossain/hand_gesture_classification/)** *(Production / Proprietary)*  
   Built an end-to-end landmark sequence classification pipeline for hands-free media control, covering data collection, curation, training, and mobile export. A finger and motion aware temporal model recognizes 9 dynamic gestures, trained on 17,900+ curated MediaPipe landmark samples (10 FPS) and reaching **95% macro F1** on held-out participants. Case study only; source code is not public.
@@ -33,17 +33,20 @@ I build end-to-end computer vision and machine learning systems, from data engin
 - **[Media UI Control Detection Pipeline](https://github.com/mubdiulhossain/media_ui_control_detector)** *(Production / Proprietary)*  
   YOLO training pipeline for detecting 14 streaming media control classes on desktop, Android, and Apple devices, trained on 5,000+ automatically collected UI images across 54 streaming platforms and reaching **98.5% mAP50**. Case study only; source code is not public.
 
-- **[mRIA - Mobile Retinal Image Analysis](https://github.com/mubdiulhossain/MyRIA_Mobile)**  *(Research Demo)*  
-  Award-winning on-device Diabetic Retinopathy screening application integrating a modified ResNet50-UNet and classification models in TensorFlow Lite with OpenCV preprocessing on Android. [Research code](https://github.com/mubdiulhossain/RBV_OD_and_DR_Multiclass_Segmentation).
-
 - **[AI Technical Tasks - LLM, NLP & RAG Exercises](https://github.com/mubdiulhossain/ai-technical-tasks)** *(Exploratory)*  
   A set of six small exercises exploring embeddings and similarity search, intent classification, lead scoring with XGBoost, prompting a small local LLM (Phi-3), and a basic RAG chatbot. Built on synthetic data as a hands-on introduction to LLM tooling.
 
-- **[Player Analytics CRM](https://github.com/mubdiulhossain/player-analytics-crm-demo)** *(Production / Proprietary)*  
-  Laravel backend API that turns raw game events into business metrics such as new and cumulative players, growth, most active hour, time spent, and churn rate, returned as JSON for dashboards. Supports multiple games, with metrics calculated using Eloquent and SQL on MySQL. Case study only; source code is not public.
+- **[mRIA - Mobile Retinal Image Analysis](https://github.com/mubdiulhossain/MyRIA_Mobile)** *(Research Demo)*  
+  Award-winning on-device Diabetic Retinopathy screening application integrating a modified ResNet50-UNet and classification models in TensorFlow Lite with OpenCV preprocessing on Android.
+
+- **[Retinal Image Analysis Research](https://github.com/mubdiulhossain/RBV_OD_and_DR_Multiclass_Segmentation)** *(Research)*  
+  The research workspace behind mRIA, covering retinal blood vessel segmentation (B-COSFIRE and Frangi filters), optic disc localization, and multi-class lesion segmentation with a ResNet50-UNet, validated on public datasets. Supported three Scopus-indexed publications.
 
 - **[FundusClassifier](https://github.com/mubdiulhossain/FundusClassifier)**  
-  Deep learning pipeline for automated retinal fundus image classification and evaluation.
+  Trained a deep learning CNN classifier that recognizes retinal fundus images, and integrated it into mRIA to automatically detect and capture fundus images from the camera feed.
+
+- **[Player Analytics CRM](https://github.com/mubdiulhossain/player-analytics-crm-demo)** *(Production / Proprietary)*  
+  Laravel backend API that turns raw game events into business metrics such as new and cumulative players, growth, most active hour, time spent, and churn rate, returned as JSON for dashboards. Supports multiple games, with metrics calculated using Eloquent and SQL on MySQL. Case study only; source code is not public.
 
 ---
 
