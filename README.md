@@ -1,6 +1,6 @@
 # Hi, I'm Mubdiul Hossain
 
-**AI & Computer Vision Engineer | Machine Learning Pipelines | On-Device Inference**
+**Machine Learning & Computer Vision Engineer | Software Engineering Pipelines**
 
 I build end-to-end computer vision and machine learning systems, from dataset curation and model training to quantized deployment on mobile and edge hardware.
 
