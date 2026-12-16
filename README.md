@@ -28,10 +28,10 @@ I build end-to-end computer vision and machine learning systems, from data engin
 ### Featured Projects
 
 - **[Media UI Control Detection Pipeline](https://github.com/mubdiulhossain/media_ui_control_detector)** *(Production / Proprietary)*  
-  YOLO training pipeline for detecting 14 streaming media control classes on desktop, Android, and Apple devices, trained on 5,000+ automatically collected UI images across 54 streaming platforms and reaching **98.5% mAP50**. Case study only; source code is not public.
+  YOLO training pipeline for detecting 14 streaming media control classes on desktop, Android, and Apple devices, trained on 5,000+ automatically collected UI images across 54 streaming platforms and reaching **98.5% mAP50**.
 
-- **[Real-Time Hand Gesture Recognition Pipeline](https://github.com/mubdiulhossain/hand_gesture_classification/)** *(Production / Proprietary)*  
-  Built an end-to-end landmark sequence classification pipeline for hands-free media control, covering data collection, curation, training, and mobile export. A finger and motion aware temporal model recognizes 9 dynamic gestures, trained on 17,900+ curated MediaPipe landmark samples (10 FPS) and reaching **95% macro F1** on held-out participants. Case study only; source code is not public.
+- **[Dynamic Hand Gesture Classification Pipeline](https://github.com/mubdiulhossain/hand_gesture_classification/)** *(Production / Proprietary)*  
+  Built an end-to-end landmark sequence classification pipeline for hands-free media control, covering data collection, curation, training, and mobile export. A finger and motion aware temporal model recognizes 9 dynamic gestures, trained on 17,900+ curated MediaPipe landmark samples (10 FPS) and reaching **95.4% macro F1** on held-out participants.
 
 - **[AI Technical Tasks - LLM, NLP & RAG Exercises](https://github.com/mubdiulhossain/ai-technical-tasks)** *(Exploratory)*  
   A set of six small exercises exploring embeddings and similarity search, intent classification, lead scoring with XGBoost, prompting a small local LLM (Phi-3), and a basic RAG chatbot. Built on synthetic data as a hands-on introduction to LLM tooling.
